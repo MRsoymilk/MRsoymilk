@@ -1,16 +1,16 @@
 ## Daily Commits
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MRsoymilk/MRsoymilk/main/assets/daily-contributions-dark.svg?v=261211">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MRsoymilk/MRsoymilk/main/assets/daily-contributions-light.svg?v=261211">
-  <img alt="Daily commits" src="https://raw.githubusercontent.com/MRsoymilk/MRsoymilk/main/assets/daily-contributions-light.svg?v=261211" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MRsoymilk/MRsoymilk/main/assets/daily-contributions-dark.svg?v=261212">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MRsoymilk/MRsoymilk/main/assets/daily-contributions-light.svg?v=261212">
+  <img alt="Daily commits" src="https://raw.githubusercontent.com/MRsoymilk/MRsoymilk/main/assets/daily-contributions-light.svg?v=261212" width="100%">
 </picture>
 
 ## Recently Active Projects
 
 <!-- RECENT_PROJECTS:START -->
 01. **[LiSnap](https://github.com/MRsoymilk/LiSnap)** · Rust · updated 1w ago — Cross-platform screenshot tool
-02. **[mHyprBar](https://github.com/MRsoymilk/mHyprBar)** · Rust · updated 2w ago — A native Wayland status bar for Hyprland
+02. **[mHyprBar](https://github.com/MRsoymilk/mHyprBar)** · Rust · ★ 1 · updated 2w ago — A native Wayland status bar for Hyprland
 03. **[xiaomi_TM1801_light](https://github.com/MRsoymilk/xiaomi_TM1801_light)** · Rust · updated 3w ago — xiaomi TM1801 light control for Linux
 04. **[Vssjx](https://github.com/MRsoymilk/Vssjx)** · Assembly · ★ 4 · updated 1mo ago — 冒泡社区蜀山剑侠！学习
 05. **[ctlyrics](https://github.com/MRsoymilk/ctlyrics)** · Rust · ★ 1 · updated 1mo ago — cmus terminal lyrics
