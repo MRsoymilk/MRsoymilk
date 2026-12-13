@@ -1,9 +1,9 @@
 ## Daily Commits
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MRsoymilk/MRsoymilk/main/assets/daily-contributions-dark.svg?v=261212">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MRsoymilk/MRsoymilk/main/assets/daily-contributions-light.svg?v=261212">
-  <img alt="Daily commits" src="https://raw.githubusercontent.com/MRsoymilk/MRsoymilk/main/assets/daily-contributions-light.svg?v=261212" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MRsoymilk/MRsoymilk/main/assets/daily-contributions-dark.svg?v=261213">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MRsoymilk/MRsoymilk/main/assets/daily-contributions-light.svg?v=261213">
+  <img alt="Daily commits" src="https://raw.githubusercontent.com/MRsoymilk/MRsoymilk/main/assets/daily-contributions-light.svg?v=261213" width="100%">
 </picture>
 
 ## Recently Active Projects
@@ -17,7 +17,7 @@
 06. **[EndlessVibe](https://github.com/MRsoymilk/EndlessVibe)** · Rust · updated 1mo ago — Just do vibe coding!
 07. **[ReadAll](https://github.com/MRsoymilk/ReadAll)** · Rust · updated 2mo ago — Cross-platform e-book reading
 08. **[mHyprMenu](https://github.com/MRsoymilk/mHyprMenu)** · Rust · ★ 1 · updated 2mo ago — A small native Wayland cascading context menu for Hyprland.
-09. **[cim](https://github.com/MRsoymilk/cim)** · C++ · updated 2mo ago — Command-im
+09. **[cim](https://github.com/MRsoymilk/cim)** · C++ · updated 3mo ago — Command-im
 10. **[YoAuthorize](https://github.com/MRsoymilk/YoAuthorize)** · C++ · updated 3mo ago — ya! net. simple network implement
 <!-- RECENT_PROJECTS:END -->
 
