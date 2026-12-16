@@ -1,19 +1,19 @@
 ## Daily Commits
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MRsoymilk/MRsoymilk/main/assets/daily-contributions-dark.svg?v=261215">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MRsoymilk/MRsoymilk/main/assets/daily-contributions-light.svg?v=261215">
-  <img alt="Daily commits" src="https://raw.githubusercontent.com/MRsoymilk/MRsoymilk/main/assets/daily-contributions-light.svg?v=261215" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MRsoymilk/MRsoymilk/main/assets/daily-contributions-dark.svg?v=261216">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MRsoymilk/MRsoymilk/main/assets/daily-contributions-light.svg?v=261216">
+  <img alt="Daily commits" src="https://raw.githubusercontent.com/MRsoymilk/MRsoymilk/main/assets/daily-contributions-light.svg?v=261216" width="100%">
 </picture>
 
 ## Recently Active Projects
 
 <!-- RECENT_PROJECTS:START -->
-01. **[LiSnap](https://github.com/MRsoymilk/LiSnap)** · Rust · updated 1w ago — Cross-platform screenshot tool
+01. **[LiSnap](https://github.com/MRsoymilk/LiSnap)** · Rust · updated 2w ago — Cross-platform screenshot tool
 02. **[mHyprBar](https://github.com/MRsoymilk/mHyprBar)** · Rust · ★ 1 · updated 2w ago — A native Wayland status bar for Hyprland
 03. **[xiaomi_TM1801_light](https://github.com/MRsoymilk/xiaomi_TM1801_light)** · Rust · updated 4w ago — xiaomi TM1801 light control for Linux
 04. **[Vssjx](https://github.com/MRsoymilk/Vssjx)** · Assembly · ★ 4 · updated 1mo ago — 冒泡社区蜀山剑侠！学习
-05. **[ctlyrics](https://github.com/MRsoymilk/ctlyrics)** · Rust · ★ 1 · updated 1mo ago — cmus terminal lyrics
+05. **[ctlyrics](https://github.com/MRsoymilk/ctlyrics)** · Rust · ★ 1 · updated 2mo ago — cmus terminal lyrics
 06. **[EndlessVibe](https://github.com/MRsoymilk/EndlessVibe)** · Rust · updated 2mo ago — Just do vibe coding!
 07. **[ReadAll](https://github.com/MRsoymilk/ReadAll)** · Rust · updated 2mo ago — Cross-platform e-book reading
 08. **[mHyprMenu](https://github.com/MRsoymilk/mHyprMenu)** · Rust · ★ 1 · updated 2mo ago — A small native Wayland cascading context menu for Hyprland.
